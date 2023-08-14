@@ -18,3 +18,8 @@ The following are the basic requirements needed in order setup this project in y
 3. Amazon Web services account with an user.
 4. `brew install make`. This will install make on macbooks. You can also install make using **choco** for windows, but I have not used it.
     Based on your linux flavour, you can use the corresponding package manager to install make.
+
+
+The Documentation is setup as follows:
+- Setup: This page contains all the steps to setup the project in your local
+- Orchestration: This page explains the flow of the project and each individual pipelines.
