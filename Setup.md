@@ -70,7 +70,7 @@ Verify whether **make** is installed. Once verified, run the following command i
    This will setup your AWS profile in your local computer.
 
 
-   In order to setup s3 bucket using terraform, run the following commands in your terminal:
+   --- In order to setup s3 bucket using terraform, run the following commands in your terminal:
 
       terraform init
    This command initializes the terraform to identify the bucket where the state file is stored. To check what resources will be created 
