@@ -29,7 +29,7 @@ Verify whether **make** is installed. Once verified, run the following command i
 
  Run the following 2 commands in your terminal to restart the docker containers:
 
- make shutdown
+   make shutdown
 
  This command will stop the docker containers. Then run `make prefect_deploy` to start the project. This will ensure the prefect code is 
  deployed to the server.
@@ -62,9 +62,9 @@ Verify whether **make** is installed. Once verified, run the following command i
 
    `aws configure`. This command will ask for
 
-   AWS_ACCESS_KEY_ID
-   AWS_ACCESS_SECRET_KEY
-   region (Enter the region name where you want trying to create the S3 bucket)
+     AWS_ACCESS_KEY_ID
+     AWS_ACCESS_SECRET_KEY
+     region (Enter the region name where you want trying to create the S3 bucket)
 
    This will setup your AWS profile in your local computer.
 
