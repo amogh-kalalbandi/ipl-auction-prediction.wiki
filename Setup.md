@@ -55,8 +55,8 @@ Verify whether **make** is installed. Once verified, run the following command i
    2.1.3 Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.
 
    2.1.4 Run the following 2 command in your terminal to load your access keys.
-    `export AWS_ACCESS_KEY_ID=<generated AWS_ACCESS_KEY>`
-    `export AWS_SECRET_ACCESS_KEY=<generated AWS_ACCESS_SECRET_KEY>`
+      export AWS_ACCESS_KEY_ID=<generated AWS_ACCESS_KEY>
+      export AWS_SECRET_ACCESS_KEY=<generated AWS_ACCESS_SECRET_KEY>
 
    Once the above 2 commands are run, run the following command to configure your aws profile:
 
