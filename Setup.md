@@ -8,28 +8,29 @@ Steps to setup the project in local:
 
     `make prefect_deploy`
 
-  This command starts mlflow server, prefect server, prefect worker and deploys the orchestration code to prefect server. It usually takes 2-3     
-  minutes to complete. Once completed, wait for 10 seconds for prefect server to start. Then you can access prefect server at following URL:
+     This command starts mlflow server, prefect server, prefect worker and deploys the orchestration code to prefect server. It usually takes 
+     2-3 minutes to complete. Once completed, wait for 10 seconds for prefect server to start. Then you can access prefect server at following 
+     URL:
 
-  [prefect server](http://localhost:4200)
+       [prefect server](http://localhost:4200)
 
-  The following URL will take you to MLFlow server:
+       The following URL will take you to MLFlow server:
 
-  [mlflow server](http://localhost:5000)
+       [mlflow server](http://localhost:5000)
 
-  Ensure that both the services are up and running.
+       Ensure that both the services are up and running.
 
-  P.S.: If container fails to start due to following error:
+       P.S.: If container fails to start due to following error:
 
-  `This deployment configuration references work pool 'job-pool' which does not exist. This means no worker will be able to pick up its runs. 
-   You can create a work pool in the Prefect UI.`
+      `This deployment configuration references work pool 'job-pool' which does not exist. This means no worker will be able to pick up its 
+       runs. You can create a work pool in the Prefect UI.`
 
-  Run the following 2 commands in your terminal to restart the docker containers:
+       Run the following 2 commands in your terminal to restart the docker containers:
 
-  `make shutdown`
+       `make shutdown`
 
-  This command will stop the docker containers. Then run `make prefect_deploy` to start the project. This will ensure the prefect code is 
-  deployed to the server.
+       This command will stop the docker containers. Then run `make prefect_deploy` to start the project. This will ensure the prefect code is 
+       deployed to the server.
 
 2. Setup the AWS S3 bucket to store model artifacts.
 
@@ -43,7 +44,7 @@ Steps to setup the project in local:
 
       2.1.1 Create a new S3 bucket. I will refer to this as infra bucket.
 
-      2.1.2 Create an User in your AWS account. Attach `[AmazonS3FullAccess](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-2#/policies/details/arn%3Aaws%3Aiam%3A%3Aaws%3Apolicy%2FAmazonS3FullAccess)` policy to the user.
+      2.1.2 Create an User in your AWS account. Attach [AmazonS3FullAccess](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-2#/policies/details/arn%3Aaws%3Aiam%3A%3Aaws%3Apolicy%2FAmazonS3FullAccess) policy to the user.
 
       2.1.3 Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.
 
