@@ -7,3 +7,14 @@ Indian Premiere League (IPL) is the richest cricket league in the world. It's al
 ### Problem Statement:
 
 To predict price of players in IPL auctions based on their past stats.
+
+
+### Requirements:
+
+The following are the basic requirements needed in order setup this project in your local.
+
+1. [Terraform](https://developer.hashicorp.com/terraform/downloads). Download based on your OS.
+2. [Docker](https://docs.docker.com/get-docker/)
+3. Amazon Web services account with an user.
+4. `brew install make`. This will install make on macbooks. You can also install make using **choco** for windows, but I have not used it.
+    Based on your linux flavour, you can use the corresponding package manager to install make.
