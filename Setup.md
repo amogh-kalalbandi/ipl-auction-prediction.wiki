@@ -54,14 +54,14 @@ Verify whether **make** is installed. Once verified, run the following command i
     `export AWS_ACCESS_KEY_ID=<generated AWS_ACCESS_KEY>`
     `export AWS_SECRET_ACCESS_KEY=<generated AWS_ACCESS_SECRET_KEY>`
 
-    Once the above 2 commands are run, run the following command to configure your aws profile:
+   Once the above 2 commands are run, run the following command to configure your aws profile:
 
-    `aws configure`. This command will ask for
+   `aws configure`. This command will ask for
      - AWS_ACCESS_KEY_ID
      - AWS_ACCESS_SECRET_KEY
      - region (Enter the region name where you want trying to create the S3 bucket)
 
-    This will setup your AWS profile in your local computer.
+   This will setup your AWS profile in your local computer.
 
 
    In order to setup s3 bucket using terraform, run the following commands in your terminal:
