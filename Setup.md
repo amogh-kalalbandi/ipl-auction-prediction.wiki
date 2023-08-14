@@ -58,9 +58,9 @@ Verify whether **make** is installed. Once verified, run the following command i
 
    `aws configure`. This command will ask for
 
-     - AWS_ACCESS_KEY_ID
-     - AWS_ACCESS_SECRET_KEY
-     - region (Enter the region name where you want trying to create the S3 bucket)
+   AWS_ACCESS_KEY_ID
+   AWS_ACCESS_SECRET_KEY
+   region (Enter the region name where you want trying to create the S3 bucket)
 
    This will setup your AWS profile in your local computer.
 
