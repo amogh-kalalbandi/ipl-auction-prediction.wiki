@@ -34,6 +34,10 @@ Verify whether **make** is installed. Once verified, run the following command i
  This command will stop the docker containers. Then run `make prefect_deploy` to start the project. This will ensure the prefect code is 
  deployed to the server.
 
+
+***
+
+
 **2. Setup the AWS S3 bucket to store model artifacts.**
 
   There are 2 ways to setup the S3 bucket.
