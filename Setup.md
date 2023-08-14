@@ -42,19 +42,19 @@ Verify whether **make** is installed. Once verified, run the following command i
 
   There are 2 ways to setup the S3 bucket.
 
-  2.1 Using terraform
+  -- Using terraform
 
   You will need 2 s3 buckets if you are setting up using terraform. One bucket to store the terraform state file. Another to store the 
   model artifacts. The reason to have 2 buckets is when you initialise the terraform, the bucket where the state file will be stored needs 
   to be created beforehand.
 
-   2.1.1 Create a new S3 bucket. I will refer to this as infra bucket.
+   --- Create a new S3 bucket. I will refer to this as infra bucket.
 
-   2.1.2 Create an User in your AWS account. Attach [AmazonS3FullAccess](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-2#/policies/details/arn%3Aaws%3Aiam%3A%3Aaws%3Apolicy%2FAmazonS3FullAccess) policy to the user.
+   --- Create an User in your AWS account. Attach [AmazonS3FullAccess](https://us-east-1.console.aws.amazon.com/iamv2/home?region=us-east-2#/policies/details/arn%3Aaws%3Aiam%3A%3Aaws%3Apolicy%2FAmazonS3FullAccess) policy to the user.
 
-   2.1.3 Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.
+   --- Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.
 
-   2.1.4 Run the following 2 command in your terminal to load your access keys.
+   --- Run the following 2 command in your terminal to load your access keys.
 
     export AWS_ACCESS_KEY_ID=<generated AWS_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<generated AWS_ACCESS_SECRET_KEY>
