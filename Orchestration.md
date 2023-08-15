@@ -32,7 +32,7 @@ The pipeline also has a small **monitoring** step. it calculates the prediction 
 
 ![Prediction Pipeline](https://github.com/amogh-kalalbandi/ipl-auction-prediction/blob/main/pipeline_images/prediction_pipeline.png)
 
--- Make sure you are running this pipeline after you have the training pipeline.
+-- Make sure you are running this pipeline after you have run the training pipeline.
 
 -- To run the pipeline, Open `http://localhost:4200`.
 
