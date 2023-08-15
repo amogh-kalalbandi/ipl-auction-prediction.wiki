@@ -110,7 +110,7 @@ Once the command finishes, verify whether the buckets are created in your AWS Ac
 
     pip install awscli
 
--- Once the above 2 commands are run, run the following command to configure your aws profile:
+-- Once the above command is run, run the following command to configure your aws profile:
 `aws configure`. This command will ask for
 
     AWS_ACCESS_KEY_ID
