@@ -79,7 +79,7 @@ Again this command asks you for bucket name for which you need to enter or paste
 
 Once the command finishes, verify whether the buckets are created in your AWS Account in S3 services section.
 
-## 3. Copy input files to S3 bucket
+### Copy input files to S3 bucket
 
 -- Copy the file / Upload the file `data/training_data.csv` to the infra bucket to the following location:
 
