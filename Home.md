@@ -21,6 +21,6 @@ The following are the basic requirements needed in order setup this project in y
 
 
 The Documentation is setup as follows:
-- Setup using docker: This page contains all the steps to setup the project in your local using docker compose
-- Setup without docker compose: This page contains all the steps to setup the project in your local without using docker compose
-- Orchestration: This page explains the flow of the project and each individual pipelines.
+- [Setup using docker](https://github.com/amogh-kalalbandi/ipl-auction-prediction/wiki/Setup-using-docker): This page contains all the steps to setup the project in your local using docker compose
+- [Setup without docker compose](https://github.com/amogh-kalalbandi/ipl-auction-prediction/wiki/Setup-without-using-docker-compose): This page contains all the steps to setup the project in your local without using docker compose
+- [Orchestration](https://github.com/amogh-kalalbandi/ipl-auction-prediction/wiki/Orchestration): This page explains the flow of the project and each individual pipelines.
