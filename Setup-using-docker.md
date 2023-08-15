@@ -55,7 +55,10 @@ You will need 2 s3 buckets if you are setting up using terraform. One bucket to 
     export AWS_SECRET_ACCESS_KEY=<generated AWS_ACCESS_SECRET_KEY>
 
 Once the above 2 commands are run, run the following command to configure your aws profile:
-`aws configure`. This command will ask for
+
+    aws configure
+
+This command will ask for
 
     AWS_ACCESS_KEY_ID
     AWS_ACCESS_SECRET_KEY
