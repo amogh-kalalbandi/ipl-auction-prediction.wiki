@@ -41,6 +41,10 @@ Once the virtual environment is created and activated, run the following command
     pipenv shell
     prefect deploy -n ipl-auction-training && prefect deploy -n ipl-auction-prediction
 
+***
+
+Note: The following 3 steps uses docker. You can download docker using the link given in the home page.
+
 ### 8. Switch to the terminal window where you deployed the code. Run the following command to start the localstack docker image:
 
     localstack start -d
@@ -51,7 +55,50 @@ Once the virtual environment is created and activated, run the following command
 
 ### 10. Copy the Input files to localstack S3 bucket:
 
-    awslocal s3 cp data/training_data.csv s3://mlflow-artifacts-remote-amogh/training_data/training_data_2022.csv
-    awslocal s3 cp data/prediction_data.csv s3://mlflow-artifacts-remote-amogh/prediction_data/prediction_data_2022.csv
+    awslocal s3 cp data/training_data.csv s3://mlflow-artifacts-remote-<Your name>/training_data/training_data_2022.csv
+    awslocal s3 cp data/prediction_data.csv s3://mlflow-artifacts-remote-<Your name>/prediction_data/prediction_data_2022.csv
     
 
+### 11. Create a prefect variable for local environment:
+
+    -- Navigate to http://localhost:4200
+    -- On the left side menu, there is a option called (x) Variables. Click on it.
+    -- It opens the variable section. Click the '+' button on top of the page
+    -- For Name, Enter IS_ENVIRONMENT_LOCAL
+    -- For Value, Enter True
+
+*** 
+
+Note: If you cannot install docker the follow the next steps. If you have docker then the following steps are not required. The following steps creates an AWS S3 bucket. Ensure that you have an AWS account.
+
+### 8. Create a new S3 bucket. This bucket will contain all the input files.
+
+    mlflow-artifacts-remote-<Your name>
+
+### 9. Create an User in your AWS account. Attach AmazonS3FullAccess policy to the user.
+
+### 10. Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.
+
+### 11. Run the following 2 command in your terminal to load your access keys.
+
+    export AWS_ACCESS_KEY_ID=<generated AWS_ACCESS_KEY>
+    export AWS_SECRET_ACCESS_KEY=<generated AWS_ACCESS_SECRET_KEY>
+
+### 11. Once the above 2 commands are run, run the following command to configure your aws profile:
+
+`aws configure`. This command will ask for
+
+    AWS_ACCESS_KEY_ID
+    AWS_ACCESS_SECRET_KEY
+    region (Enter the region name where you want trying to create the S3 bucket)
+
+This will setup your AWS profile in your local computer.
+
+### 12. Upload the Input files to cloud S3 bucket:
+
+    aws s3 cp data/training_data.csv s3://mlflow-artifacts-remote-<Your name>/training_data/training_data_2022.csv
+    aws s3 cp data/prediction_data.csv s3://mlflow-artifacts-remote-<Your name>/prediction_data/prediction_data_2022.csv
+
+***
+
+Once the above steps are completed, you are good to run the pipelines. You can find the explanation about pipelines in orchestration section of wiki.
