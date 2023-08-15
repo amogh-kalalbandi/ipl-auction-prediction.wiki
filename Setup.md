@@ -81,3 +81,15 @@ Verify whether **make** is installed. Once verified, run the following command i
    Again this command asks you for bucket name for which you need to enter or paste `player-auction-data`.
 
    Once the command finishes, verify whether the buckets are created in your AWS Account in S3 services section.
+
+***
+
+**3. Copy input files to S3 bucket**
+
+-- Copy the file / Upload the file `data/training_data.csv` to the infra bucket to the following location:
+
+`s3://<infra bucket name>/training_data/training_data_2021.csv`
+
+-- Copy the file / Upload the file `data/prediction_data.csv` to the infra bucket to the following location:
+
+`s3://<infra bucket name>/prediction_data/prediction_data_2022.csv`
