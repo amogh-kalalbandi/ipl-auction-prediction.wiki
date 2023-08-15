@@ -41,11 +41,15 @@ Once the virtual environment is created and activated, run the following command
     pipenv shell
     prefect deploy -n ipl-auction-training && prefect deploy -n ipl-auction-prediction
 
-### 8. Switch to the terminal window where you deployed the code. Run the following commands to create S3 bucket using localstack. Ensure that you replace <Your name> with actual name.
+### 8. Switch to the terminal window where you deployed the code. Run the following command to start the localstack docker image:
+
+    localstack start -d
+
+### 9. Switch to the terminal window where you deployed the code. Run the following commands to create S3 bucket using localstack. Ensure that you replace <Your name> with actual name.
 
     awslocal s3api create-bucket --bucket mlflow-artifacts-remote-<Your name> --region us-east-1
 
-### 9. Copy the Input files to localstack S3 bucket:
+### 10. Copy the Input files to localstack S3 bucket:
 
     awslocal s3 cp data/training_data.csv s3://mlflow-artifacts-remote-amogh/training_data/training_data_2022.csv
     awslocal s3 cp data/prediction_data.csv s3://mlflow-artifacts-remote-amogh/prediction_data/prediction_data_2022.csv
