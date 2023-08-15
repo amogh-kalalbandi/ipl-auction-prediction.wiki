@@ -28,7 +28,7 @@ This pipeline pulls the input training_data_2021.csv from S3 bucket and trains a
 
 This pipeline pulls the latest model from the model registry. pulls the prediction data from S3 bucket. predict the auction price and generates a CSV file which contains the auction price amount for players present in the prediction_data_2022.csv file.
 
-The pipeline also has a small monitoring step. it calculates the prediction percentage value (as a last step) which is the total percentage of predictions which is within the acceptable range. If this range is violated, then it sends out an email to the person whose SMTP creds are setup Email Server Credentials block. The following is an image of the pipeline and flow of data.
+The pipeline also has a small **monitoring** step. it calculates the prediction percentage value (as a last step) which is the total percentage of predictions which is within the acceptable range. If this range is violated, then it sends out an email to the person whose SMTP creds are setup Email Server Credentials block. The following is an image of the pipeline and flow of data.
 
 ![Prediction Pipeline](https://github.com/amogh-kalalbandi/ipl-auction-prediction/blob/main/pipeline_images/prediction_pipeline.png)
 
