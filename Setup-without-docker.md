@@ -1,0 +1,43 @@
+### Description:
+
+This page will help you setup the project without docker and storing the artifact files in local SQLite DB.
+
+## 1. Install pipenv in your local:
+
+Open a terminal window and run the following command. If you already have pipenv installed then you can skip this step:
+
+    pip install pipenv
+
+## 2. Install pipenv in your local:
+
+Once you have cloned this repository to your local machine, cd to that directory and run the following command
+
+    pipenv shell
+
+This command creates a new virtual environment to install all necessary packages.
+
+## 3. Install all the dependency packages using pipenv:
+
+Once the virtual environment is created and activated, run the following command to install all the python packages:
+
+    pipenv install --system --deploy
+
+## 4. Start the mlflow server in the same directory where you have installed all python packages:
+
+    mlflow server --backend-store-uri=sqlite:///mlflow.db
+
+## 5. Open a new terminal window. cd to the folder where you have cloned the project. Start the prefect worker:
+
+    pipenv shell
+    prefect server start
+
+## 6. Open a new terminal window. cd to the folder where you have cloned the project. Start the prefect worker:
+
+    pipenv shell
+    prefect worker start -p "job-pool" --type "process"
+
+## 7. Open a new terminal window. cd to the folder where you have cloned the project. Deploy the orchestration code to prefect server:
+
+    pipenv shell
+    prefect deploy -n ipl-auction-training && prefect deploy -n ipl-auction-prediction
+
