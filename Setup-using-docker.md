@@ -29,7 +29,7 @@ Verify whether **make** is installed. Once verified, run the following command i
 
  Run the following 2 commands in your terminal to restart the docker containers:
 
-   make shutdown
+`make shutdown`
 
  This command will stop the docker containers. Then run `make prefect_deploy` to start the project. This will ensure the prefect code is 
  deployed to the server.
@@ -78,6 +78,8 @@ Verify whether **make** is installed. Once verified, run the following command i
    Again this command asks you for bucket name for which you need to enter or paste `player-auction-data`.
 
    Once the command finishes, verify whether the buckets are created in your AWS Account in S3 services section.
+
+***
 
    ### Without using terraform
 
