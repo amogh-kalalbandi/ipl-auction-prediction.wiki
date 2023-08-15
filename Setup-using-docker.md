@@ -39,7 +39,7 @@ Verify whether **make** is installed. Once verified, run the following command i
 
   There are 2 ways to setup the S3 bucket.
 
-  -- Using terraform
+  ### Using terraform
 
   You will need 2 s3 buckets if you are setting up using terraform. One bucket to store the terraform state file. Another to store the 
   model artifacts. The reason to have 2 buckets is when you initialise the terraform, the bucket where the state file will be stored needs 
@@ -79,6 +79,36 @@ Verify whether **make** is installed. Once verified, run the following command i
 
    Once the command finishes, verify whether the buckets are created in your AWS Account in S3 services section.
 
+   ### Without using terraform
+
+   -- Create a new S3 bucket. This bucket will contain all the input files.
+
+       mlflow-artifacts-remote-<Your name>
+
+   -- Create an User in your AWS account. Attach AmazonS3FullAccess policy to the user.
+
+   -- Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.   
+
+   -- Run the following 2 command in your terminal to load your access keys.
+
+       export AWS_ACCESS_KEY_ID=<generated AWS_ACCESS_KEY>
+       export AWS_SECRET_ACCESS_KEY=<generated AWS_ACCESS_SECRET_KEY>
+
+   -- Once the above 2 commands are run, run the following command to configure your aws profile:
+
+   `aws configure`. This command will ask for
+
+       AWS_ACCESS_KEY_ID
+       AWS_ACCESS_SECRET_KEY
+       region (Enter the region name where you want trying to create the S3 bucket)
+
+   This will setup your AWS profile in your local computer.
+
+   -- Upload the Input files to cloud S3 bucket:
+
+       aws s3 cp data/training_data.csv s3://mlflow-artifacts-remote-<Your name>/training_data/training_data_2022.csv
+       aws s3 cp data/prediction_data.csv s3://mlflow-artifacts-remote-<Your name>/prediction_data/prediction_data_2022.csv
+
 
 ## 3. Copy input files to S3 bucket
 
@@ -89,3 +119,7 @@ Verify whether **make** is installed. Once verified, run the following command i
 -- Copy the file / Upload the file `data/prediction_data.csv` to the infra bucket to the following location:
 
 `s3://<infra bucket name>/prediction_data/prediction_data_2022.csv`
+
+***
+
+   Once the above steps are completed, you are good to run the pipelines. You can find the explanation about pipelines in orchestration section of wiki.
