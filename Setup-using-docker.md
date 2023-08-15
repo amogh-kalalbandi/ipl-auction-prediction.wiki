@@ -4,7 +4,7 @@ The project uses docker containers to setup the services required. The docker ha
 
 Steps to setup the project in local:
 
-###1. Setup docker containers in local
+##1. Setup docker containers in local
 
 Verify whether **make** is installed. Once verified, run the following command in your terminal which starts the docker container, pulls all the necessary packages and builds the code.
 
@@ -38,7 +38,7 @@ Verify whether **make** is installed. Once verified, run the following command i
 ***
 
 
-###2. Setup the AWS S3 bucket to store model artifacts.
+##2. Setup the AWS S3 bucket to store model artifacts.
 
   There are 2 ways to setup the S3 bucket.
 
@@ -84,7 +84,7 @@ Verify whether **make** is installed. Once verified, run the following command i
 
 ***
 
-###3. Copy input files to S3 bucket
+##3. Copy input files to S3 bucket
 
 -- Copy the file / Upload the file `data/training_data.csv` to the infra bucket to the following location:
 
