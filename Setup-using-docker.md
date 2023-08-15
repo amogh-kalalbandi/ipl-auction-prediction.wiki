@@ -35,9 +35,6 @@ Verify whether **make** is installed. Once verified, run the following command i
  deployed to the server.
 
 
-***
-
-
 ## 2. Setup the AWS S3 bucket to store model artifacts.
 
   There are 2 ways to setup the S3 bucket.
@@ -82,7 +79,6 @@ Verify whether **make** is installed. Once verified, run the following command i
 
    Once the command finishes, verify whether the buckets are created in your AWS Account in S3 services section.
 
-***
 
 ## 3. Copy input files to S3 bucket
 
