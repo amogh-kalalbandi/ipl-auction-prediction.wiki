@@ -21,5 +21,6 @@ The following are the basic requirements needed in order setup this project in y
 
 
 The Documentation is setup as follows:
-- Setup: This page contains all the steps to setup the project in your local
+- Setup using docker: This page contains all the steps to setup the project in your local using docker compose
+- Setup without docker compose: This page contains all the steps to setup the project in your local without using docker compose
 - Orchestration: This page explains the flow of the project and each individual pipelines.
