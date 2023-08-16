@@ -140,3 +140,10 @@ Create a new folder name `preprocessor` in the root folder of the project i.e. i
 ***
 
    Once the above steps are completed, you are good to run the pipelines. You can find the explanation about pipelines in orchestration section of wiki.
+
+
+***
+
+If you want to stop the docker containers. Run the following command:
+
+    make shutdown
