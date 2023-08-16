@@ -41,3 +41,8 @@ The pipeline also has a small **monitoring** step. it calculates the prediction 
 -- Click on prediction-flow/ipl-auction-prediction. Click on Run > Quick Run button on top right corner.
 
 -- This will create a flow run. you can track its status on the UI in the same window or in flow runs section in left panel.
+
+
+***
+
+Once the pipelines run successfully, navigate to `http://localhost:5000` to see the MLFlow client. You will be seeing 2 experiments, one for training the model and other for logging the metrics for monitoring. You can also see the model registry where the trained model is moved to production stage.
