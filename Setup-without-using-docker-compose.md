@@ -69,15 +69,15 @@ Note: The following 3 steps uses docker. You can download docker using the link 
 
 *** 
 
-Note: If you cannot install docker the follow the next steps. If you have docker then the following steps are not required. The following steps creates an AWS S3 bucket. Ensure that you have an AWS account.
+Note: If you cannot install docker then follow the next steps. If you have docker then the following steps are not required. The following steps creates an AWS S3 bucket. Ensure that you have an AWS account.
 
 ### 8. Create a new S3 bucket. This bucket will contain all the input files.
 
     mlflow-artifacts-remote-<Your name>
 
-### 9. Create an User in your AWS account. Attach AmazonS3FullAccess policy to the user.
+9. Create an User in your AWS account. Attach AmazonS3FullAccess policy to the user.
 
-### 10. Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.
+10. Create a pair of AWS access keys. Save these keys somewhere safe as they will be required to be setup in your .env file.
 
 ### 11. Run the following 2 command in your terminal to load your access keys.
 
