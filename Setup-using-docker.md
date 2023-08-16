@@ -62,7 +62,7 @@ Once the command finishes, verify whether the buckets are created in your AWS Ac
 
 ### Without using terraform
 
--- Create a new S3 bucket. This bucket will contain all the input files.
+-- Create a new S3 bucket in your AWS account. This bucket will contain all the input files.
 
     player-auction-data-ipl-auction-prediction
 
