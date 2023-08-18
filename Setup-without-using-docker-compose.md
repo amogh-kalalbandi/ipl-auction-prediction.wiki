@@ -99,6 +99,10 @@ This will setup your AWS profile in your local computer.
     aws s3 cp data/training_data.csv s3://mlflow-artifacts-remote-<Your name>/training_data/training_data_2022.csv
     aws s3 cp data/prediction_data.csv s3://mlflow-artifacts-remote-<Your name>/prediction_data/prediction_data_2022.csv
 
+### 13. Before you run the pipelines, make sure to create the following folder in root of the project i.e. in ipl-auction-prediction
+
+    preprocessor
+
 ***
 
 Once the above steps are completed, you are good to run the pipelines. You can find the explanation about pipelines in orchestration section of wiki.
