@@ -7,6 +7,8 @@ This page will help you setup the project without docker and storing the artifac
 Open a terminal window and run the following command. If you already have pipenv installed then you can skip this step:
 
     pip install pipenv
+or
+    pip3 install pipenv
 
 ### 2. Install pipenv in your local:
 
