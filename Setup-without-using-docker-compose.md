@@ -9,6 +9,7 @@ Open a terminal window and run the following command. If you already have pipenv
     pip install pipenv
     or
     pip3 install pipenv
+    pipenv --python=3.9
 
 
 ### 2. Install pipenv in your local:
