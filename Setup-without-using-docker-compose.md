@@ -9,14 +9,14 @@ Open a terminal window and run the following command. If you already have pipenv
     - pip install pipenv
     or
     - pip3 install pipenv
-    - pipenv --python=3.9
 
 
 ### 2. Install pipenv in your local:
 
 Once you have cloned this repository to your local machine, cd to that directory and run the following command
 
-    pipenv shell
+    - pipenv --python=3.9
+    - pipenv shell
 
 This command creates a new virtual environment to install all necessary packages.
 
