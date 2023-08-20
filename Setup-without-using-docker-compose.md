@@ -1,6 +1,6 @@
 ### Description:
 
-This page will help you setup the project without docker and storing the artifact files in local SQLite DB.
+This page will help you setup the project without docker and storing the artifact files in local SQLite DB. Assuming that by the time you reach this documentation, you have cloned the project to your local
 
 ### 1. Install pipenv in your local:
 
