@@ -20,6 +20,10 @@ Once you have cloned this repository to your local machine, cd to that directory
 
 This command creates a new virtual environment to install all necessary packages.
 
+if you have anaconda installed in your local and if the above command activates the `base` environment also, then deactivate using following command
+
+    conda deactivate
+
 ### 3. Install all the dependency packages using pipenv:
 
 Once the virtual environment is created and activated, run the following command to install all the python packages:
